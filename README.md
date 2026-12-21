@@ -1,5 +1,7 @@
 Landing Page ETEC - MONTE ALTO
 
+**Ver no ar:** https://pedrinbrekin.github.io/landing-page-etec/
+
 Landing Page Institucional - ETEC ALCIDES CESTARI
 set de 2023 - nov de 2023
 
