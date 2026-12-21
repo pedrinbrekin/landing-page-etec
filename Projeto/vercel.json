@@ -1,0 +1,4 @@
+{
+  "buildCommand": "rm -rf dist && cp -r ../docs dist",
+  "outputDirectory": "dist"
+}
